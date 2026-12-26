@@ -1,1 +1,1 @@
-Team GitHub Project
+Project developed by Student B

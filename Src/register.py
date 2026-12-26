@@ -1,1 +1,1 @@
-def register(): print("User Registration")
+def register(): print("User Registration Updated")

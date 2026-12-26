@@ -1,1 +1,1 @@
-Project developed by Student B
+Project developed by Student B and Student C

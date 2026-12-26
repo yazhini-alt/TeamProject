@@ -1,1 +1,2 @@
-def calculate(): print("Simple Interest Calculation")
+def calculate():
+    print("Simple Interest and Compound Interest Calculation")
